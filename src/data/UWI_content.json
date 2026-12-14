@@ -1,0 +1,118 @@
+[
+ {
+  "type": "TYPE",
+  "content": "CONTENT"
+ },
+ {
+  "type": "title",
+  "content": "Unusualness"
+ },
+ {
+  "type": "subtitle",
+  "content": "Unusual weather index: a measure of how our day-to-day experiences of the weather are changing"
+ },
+ {
+  "type": "text",
+  "content": "The speed of temperature change shows how fast the average temperatures are changing, but the daily temperature extremes are changing rapidly too. Whether it's an extremely hot day during summer, or an unusually warm day during the colder months, climate change is causing temperature records to be broken more often than before."
+ },
+ {
+  "type": "text",
+  "content": "The unusual weather index combines information from weather stations all over the world to work out how often high-temperature records are being broken, and compares that to the number of record-breaking temperatures we would expect to see if there was no climate change. The resulting number is a measure of how unusual the weather is becoming. "
+ },
+ {
+  "type": "text",
+  "content": "The index captures the extremely hot days for each location, for example, the +40°C heatwave which happened across much of Europe in summer of 2022. \nIt also captures record-breaking temperatures that are not extreme in an absolute sense. For example, New Year's Day 2023 reached 16.2°C in the UK - the hottest New Year's Day on record.\nIt was very unusual, though not 'extreme' in the sense of unpleasantly or dangerously hot. "
+ },
+ {
+  "type": "subtitle",
+  "content": "Unusual weather differs between regions and fluctuates from year to year"
+ },
+ {
+  "type": "text",
+  "content": "All regions are experiencing more unusual weather than in the past, but in a way that fluctuates from year to year."
+ },
+ {
+  "type": "text",
+  "content": "In 2022, Europe and East Asia (including China and Japan) experienced extremely hot summers, while Australia experienced cooler, wetter weather because of a strong La Niña event. This is why the Australia card shows fewer temperature records than usual (×0.7) while Europe shows six times the expected rate."
+ },
+ {
+  "type": "dataviz",
+  "content": "REGIONS:2022"
+ },
+ {
+  "type": "text",
+  "content": "In 2023, Europe saw a hot Mediterranean summer and a strikingly warm autumn, East Asia experienced record-breaking heat through summer and autumn (Japan had its hottest summer on record), and Australia flipped from cool to record-breaking spring heat — because La Niña had given way to El Niño, which brings hotter, drier conditions to Australia. The Australia card jumping from ×0.7 in 2022 to ×3.3 in 2023 shows that reversal directly."
+ },
+ {
+  "type": "dataviz",
+  "content": "REGIONS:2023"
+ },
+ {
+  "type": "text",
+  "content": "In 2024, the El Niño that peaked in 2023 was fading but still leaving a mark. Regions that had scored extremely high the year before came down — East Asia from ×7 to ×2.9, Europe from ×5.2 to ×4 — but nothing returned to normal. The USA stands out this year at ×2.9, driven by widespread and persistent heat: Phoenix recorded 113 consecutive days above 100°F, and hot conditions spread from the Southwest across much of the country through the summer."
+ },
+ {
+  "type": "dataviz",
+  "content": "REGIONS:2024"
+ },
+ {
+  "type": "text",
+  "content": "The year 2025 was remarkable in that the index was very similar across all regions. The main reason for this is that 2025 had neither an El Niño nor La Niña - unlike years such as 2022 and 2023, which saw far greater regional variability. With ENSO (the El Niño-La Niña cycle) neutral, what's left is the steady global warming signal — and that shows up as a roughly uniform ×2 to ×2.5 across every region."
+ },
+ {
+  "type": "dataviz",
+  "content": "REGIONS:2025"
+ },
+ {
+  "type": "subtitle",
+  "content": "What do the values of the unusual weather index mean?"
+ },
+ {
+  "type": "text",
+  "content": "* A value of 1 means we are experiencing the same number of record-breaking high temperatures as we would expect if there was no climate change \n* A value of 2 means we are experiencing twice as many record-breaking high temperatures as we would expect if there was no climate change\n* A value of 0.5 means we are experiencing half as many record-breaking high temperatures as we would expect if there was no climate change"
+ },
+ {
+  "type": "subtitle",
+  "content": "What does 'unusual weather' mean?"
+ },
+ {
+  "type": "text",
+  "content": "For now, the unusual weather index looks at the number of times high temperature records are broken. It can be calculated for other aspects of weather too, such as rainfall quantities."
+ },
+ {
+  "type": "subtitle",
+  "content": "Unusual weather over the last 40 years"
+ },
+ {
+  "type": "text",
+  "content": "Values for the last 40 years of the unusual weather index show that the number of record-breaking temperature events is going up. The index varies year-on-year due to natural variability in the Earth's climate system, but the overall trend for the last three decades is increasing."
+ },
+ {
+  "type": "dataviz",
+  "content": "YEARS"
+ },
+ {
+  "type": "subtitle",
+  "content": "The effect of human activities on unusual weather"
+ },
+ {
+  "type": "text",
+  "content": "In a world without climate change, the unusual weather index would vary around a value of 1."
+ },
+ {
+  "type": "text",
+  "content": "* In colder years, there could be fewer record-breaking high temperatures than expected, meaning the unusual weather index would be below 1. \n* In warmer years, there could be more record-breaking high temperatures than expected, meaning the unusual weather index would be higher than 1."
+ },
+ {
+  "type": "text",
+  "content": "The unusual weather index is now consistently above 1; clearly showing the effects of climate change on the occurrence of record-breaking temperatures."
+ },
+ {
+  "type": "subtitle",
+  "content": "Source of the data"
+ },
+ {
+  "type": "text",
+  "content": "The unusual weather index is calculated from weather station data maintained by the US National Oceanic and Atmospheric Administration (NOAA). Analysis of the data and construction of the metric was performed by Dr Selma Guerreiro (Newcastle University) and Chris Parker (WSP)."
+ }
+]
