@@ -288,3 +288,8 @@ table.regions .muted { color: var(--muted); }
 .chapter aside .metric-go { padding-top: 0; }
 .chapter aside .scrubber { padding-top: 12px; }
 .chapter aside .next { margin-top: 12px; padding: 12px 0 0; }
+
+/* footer credits: a label above each logo */
+.credits { margin: 0; display: flex; flex-direction: column; gap: 22px; }
+.credits div { display: flex; flex-direction: column; gap: 10px; }
+.credits dd { margin: 0; display: flex; align-items: center; min-height: 27px; }

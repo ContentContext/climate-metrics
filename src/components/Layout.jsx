@@ -73,12 +73,20 @@ export function Footer({ route }) {
             <p style={{ fontSize: 16, lineHeight: 1.65, maxWidth: '60ch', color: 'var(--on-night)' }}>{fixed.footer_body}</p>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-            <span className="lbl">{fixed.credits.replace(':', '')}</span>
-            <div className="logos">
-              <a href="https://www.ucl.ac.uk/climate-action-unit/climate-action-unit-0" aria-label="UCL Climate Action Unit"><UCLClimateActionUnitLOGO /></a>
-              <a href="https://www.data4chan.ge/" aria-label="Data4Change"><Data4ChangeLOGO /></a>
-              <a href="https://www.accurat.it/" aria-label="Accurat"><AccuratLOGO /></a>
-            </div>
+            <dl className="credits">
+              <div>
+                <dt className="lbl">Project lead and metric design by</dt>
+                <dd><a href="https://www.ucl.ac.uk/climate-action-unit/climate-action-unit-0" aria-label="UCL Climate Action Unit"><UCLClimateActionUnitLOGO /></a></dd>
+              </div>
+              <div>
+                <dt className="lbl">Project workshop and design by</dt>
+                <dd><a href="https://www.data4chan.ge/" aria-label="Data4Change"><Data4ChangeLOGO /></a></dd>
+              </div>
+              <div>
+                <dt className="lbl">Project design and build in collaboration with</dt>
+                <dd><a href="https://www.accurat.it/" aria-label="Accurat"><AccuratLOGO /></a></dd>
+              </div>
+            </dl>
             <span className="lbl" style={{ lineHeight: 1.6 }}>Earth photography: NASA (Artemis II, Apollo 17).</span>
           </div>
         </div>
