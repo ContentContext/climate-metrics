@@ -25,8 +25,7 @@ function Hero({ route }) {
       <img className="hero-img" src="./images/crescent.jpg" alt="" />
       <div className="hero-shade" />
       <div ref={ref} className={`wrap hero-inner ${cls}`}>
-        <div />
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 30 }}>
+        <div className="hero-copy">
           <h1 className="visually-hidden">Climate Change in Numbers</h1>
           <p className="sentence">
             {['EEI', 'STC', 'UWI'].map((id, i) => {

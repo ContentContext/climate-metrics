@@ -110,14 +110,16 @@ html { scroll-padding-top: 76px; }
 .hero { position: relative; overflow: hidden; background: var(--night); color: var(--on-night); }
 .hero-img { position: absolute; right: -6%; top: -4%; width: 78%; height: 108%; object-fit: cover; object-position: center 70%; animation: drift 40s ease-in-out infinite; }
 .hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, var(--night) 30%, rgba(5, 7, 11, 0.72) 58%, rgba(5, 7, 11, 0.15) 85%); }
-.hero-inner { position: relative; min-height: min(820px, calc(100svh - 60px)); display: flex; flex-direction: column; justify-content: space-between; gap: 40px; padding-block: 28px 32px; }
+.hero-inner { position: relative; min-height: min(820px, calc(100svh - 60px)); display: flex; flex-direction: column; gap: 40px; padding-block: 28px 32px; }
+/* sentence sits in the upper part of the hero, not the middle */
+.hero-copy { display: flex; flex-direction: column; gap: 30px; padding-top: clamp(24px, 7vh, 88px); }
 .hero-top { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
 .brand { font-family: var(--serif); font-size: 22px; text-decoration: none; }
 .sentence { font-family: var(--serif); font-weight: 300; font-size: clamp(26px, 3vw, 45px); line-height: 1.45; }
 .sentence > span { display: block; }
 /* one sentence per line wherever it fits; phones wrap */
 @media (min-width: 861px) { .sentence > span { white-space: nowrap; } }
-.hero-foot { display: flex; justify-content: space-between; gap: 24px; font-size: 12px; color: #8c9199; flex-wrap: wrap; }
+.hero-foot { margin-top: auto; display: flex; justify-content: space-between; gap: 24px; font-size: 12px; color: #8c9199; flex-wrap: wrap; }
 
 @media (max-width: 760px) {
   .hero-img { width: 140%; right: -50%; top: auto; bottom: -12%; height: 70%; opacity: 0.7; }
